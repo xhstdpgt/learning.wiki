@@ -1,6 +1,6 @@
 # 启动ArchLinux
 
-![init001](images/OS/ArchLiunx/init001.png)
+![init001](images/ArchLinux_install_01.png)
 
 选择（x86_64）既64位打开（有时称“amd64”）
 
@@ -28,11 +28,11 @@
 p：查看当前分区情况  
 n：新建分区  
 
-![init002](images/OS/ArchLiunx/init002.png)
+![init002](images/ArchLinux_install_02.png)
 
 sda1：将（+512M）分配512M的空间用作 交换分区；
 
-![init003](images/OS/ArchLiunx/init003.png)
+![init003](images/ArchLinux_install_03.png)
 
 sda2：剩下的全部一个区（W，保存退出）
 
@@ -202,7 +202,7 @@ initrd	/intel-ucode.img /initramfs-linux.img
 
 最后，通过执行 ```reboot``` 重启系统：*systemd* 将自动卸载仍然挂载的任何分区。不要忘记移除安装介质，然后使用root帐户登录到新系统。
 
-![](images/OS/ArchLiunx/set002.png)
+![](images/ArchLiunx_set_02.png)
 
 ***
 OK，安装成功！
