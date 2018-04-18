@@ -1,6 +1,6 @@
 # 启动ArchLinux
 
-![init001](image/init001.png)
+![init001](images/OS/ArchLiunx/init001.png)
 
 选择（x86_64）既64位打开（有时称“amd64”）
 
@@ -28,11 +28,11 @@
 p：查看当前分区情况  
 n：新建分区  
 
-![init002](image/init002.png)
+![init002](images/OS/ArchLiunx/init002.png)
 
 sda1：将（+512M）分配512M的空间用作 交换分区；
 
-![init003](image/init003.png)
+![init003](images/OS/ArchLiunx/init003.png)
 
 sda2：剩下的全部一个区（W，保存退出）
 
@@ -59,7 +59,7 @@ sda2：剩下的全部一个区（W，保存退出）
 
 # 安装
 ## 选择镜像
-![set001](image/set001.png)
+![set001](images/OS/ArchLiunx/set001.png)
 用命令，再在顶部添加写入国内的镜像
 ```
 # nano /etc/pacman.d/mirrorlist
@@ -202,7 +202,7 @@ initrd	/intel-ucode.img /initramfs-linux.img
 
 最后，通过执行 ```reboot``` 重启系统：*systemd* 将自动卸载仍然挂载的任何分区。不要忘记移除安装介质，然后使用root帐户登录到新系统。
 
-![](image/set002.png)
+![](images/OS/ArchLiunx/set002.png)
 
 ***
 OK，安装成功！
