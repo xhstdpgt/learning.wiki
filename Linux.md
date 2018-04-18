@@ -1,1 +1,0 @@
-[ArchLinux](https://github.com/xhstdpgt/learning/wiki/Linux/ArchLinux)
