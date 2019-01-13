@@ -1,1 +1,1 @@
-Welcome to the Other wiki!
+welcome!
